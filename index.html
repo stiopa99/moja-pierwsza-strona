@@ -31,21 +31,35 @@
 
     <div class="footer">
       <div>
-        <div>Kurs z dnia: <strong id="stamp">–</strong></div>
-        <div id="status" class="muted"></div>
+        <div>Pobrano o: <strong id="stamp" aria-live="polite">–</strong></div>
+        <div id="status" class="muted" role="status" aria-live="polite"></div>
       </div>
       <button id="refresh" type="button">Odśwież kursy</button>
     </div>
   </main>
 
-  <p class="note">
-    Kursy: Coinbase (waluty i krypto), wykresy: Frankfurter (waluty) i CoinGecko (krypto).
-    Dane mają charakter poglądowy i nie są poradą finansową.
-    <br>
-    Ikona Solany: Clearus,
-    <a href="https://commons.wikimedia.org/wiki/File:Solana_cryptocurrency_two.jpg">Wikimedia Commons</a>,
-    licencja <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> (kadrowana i zmniejszona).
-  </p>
+  <aside class="disclaimer" aria-label="Zastrzeżenie">
+    <strong>Uwaga:</strong> to projekt edukacyjny, niekomercyjny. Kursy są <strong>orientacyjne</strong>,
+    mogą się różnić od kursów w kantorach i bankach i nie stanowią porady finansowej ani oferty.
+    Nie używaj ich do prawdziwych transakcji.
+  </aside>
+
+  <footer class="note">
+    <p>
+      Kursy walut i kryptowalut: <a href="https://www.coinbase.com/">Coinbase</a> (publiczne API).
+      Wykresy walut: <a href="https://frankfurter.dev/">Frankfurter</a> (kursy referencyjne banków centralnych).
+      Wykresy kryptowalut: Powered by <a href="https://www.coingecko.com/en/api/">CoinGecko</a>.
+    </p>
+    <p>
+      Flagi: <a href="https://github.com/lipis/flag-icons">flag-icons</a> (licencja MIT).
+      Ikony BTC i ETH: <a href="https://github.com/spothq/cryptocurrency-icons">cryptocurrency-icons</a> (CC0).
+      Ikona Solany: Clearus,
+      <a href="https://commons.wikimedia.org/wiki/File:Solana_cryptocurrency_two.jpg">Wikimedia Commons</a>,
+      licencja <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> (kadrowana i zmniejszona).
+      Szczegóły: <a href="CREDITS.md">CREDITS.md</a>. Kod: <a href="LICENSE">licencja MIT</a>.
+    </p>
+    <p>Strona nie zbiera ani nie wysyła Twoich danych. Zapytania o kursy idą bezpośrednio z Twojej przeglądarki do wymienionych serwisów, więc widzą one Twój adres IP.</p>
+  </footer>
 
   <script src="app.js"></script>
 </body>
