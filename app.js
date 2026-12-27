@@ -7,7 +7,7 @@ const CURRENCIES = [
   { code: "CHF", name: "Frank szwajcarski", type: "fiat", dec: 2 },
   { code: "EUR", name: "Euro", type: "fiat", dec: 2 },
   { code: "BTC", name: "Bitcoin", type: "crypto", dec: 8, gecko: "bitcoin" },
-  { code: "SOL", name: "Solana", type: "crypto", dec: 6, gecko: "solana", iconExt: ".png" },
+  { code: "SOL", name: "Solana", type: "crypto", dec: 6, gecko: "solana" },
   { code: "ETH", name: "Ethereum", type: "crypto", dec: 6, gecko: "ethereum" },
 ];
 

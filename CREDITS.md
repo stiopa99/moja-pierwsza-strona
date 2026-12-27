@@ -8,8 +8,7 @@ Poniżej zewnętrzne elementy użyte w projekcie.
 | Plik | Co to | Źródło | Licencja |
 | --- | --- | --- | --- |
 | `USD.svg`, `EUR.svg`, `PLN.svg`, `CHF.svg` | flagi USA, UE, Polski, Szwajcarii (wersja 4x3) | [lipis/flag-icons](https://github.com/lipis/flag-icons), pliki `flags/4x3/us.svg`, `eu.svg`, `pl.svg`, `ch.svg` (gałąź main, pakiet 7.x), bez zmian | MIT, Copyright (c) 2013 Panayiotis Lipiridis (pełny tekst poniżej) |
-| `BTC.svg`, `ETH.svg` | ikony Bitcoin i Ethereum | [spothq/cryptocurrency-icons](https://github.com/spothq/cryptocurrency-icons), `svg/color/btc.svg`, `eth.svg`, bez zmian (pliki są identyczne bajt w bajt) | CC0 1.0 (domena publiczna), [tekst](https://creativecommons.org/publicdomain/zero/1.0/) |
-| `SOL.png` | ikona Solany | Clearus, [Wikimedia Commons: Solana_cryptocurrency_two.jpg](https://commons.wikimedia.org/wiki/File:Solana_cryptocurrency_two.jpg), kadrowana i zmniejszona do 128x128 px | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Wymaga atrybucji, a ten plik po przeróbce musi pozostać na tej samej licencji (CC BY-SA 4.0). Nie obejmuje to kodu projektu. |
+| `BTC.svg`, `ETH.svg`, `SOL.svg` | ikony Bitcoin, Ethereum i Solana | [spothq/cryptocurrency-icons](https://github.com/spothq/cryptocurrency-icons), `svg/color/btc.svg`, `eth.svg`, `sol.svg`, bez zmian (pliki są identyczne bajt w bajt) | CC0 1.0 (domena publiczna), [tekst](https://creativecommons.org/publicdomain/zero/1.0/) |
 
 Uwaga: nazwy i logotypy Bitcoin, Ethereum i Solana oraz flagi użyto wyłącznie informacyjnie, do oznaczenia walut.
 Projekt nie jest związany z żadnym z tych projektów ani nie jest przez nie wspierany.
