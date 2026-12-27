@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Przelicznik walut</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="panel">
+    <h1>Przelicznik walut</h1>
+
+    <section class="chart-box">
+      <div class="chart-head">
+        <span id="chart-title">Wykres</span>
+        <span id="chart-range" class="muted">ostatnie 30 dni</span>
+      </div>
+      <div id="chart" class="chart"></div>
+    </section>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Waluta</th>
+          <th>Kod</th>
+          <th>Kwota</th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+
+    <div class="footer">
+      <div>
+        <div>Kurs z dnia: <strong id="stamp">–</strong></div>
+        <div id="status" class="muted"></div>
+      </div>
+      <button id="refresh" type="button">Odśwież kursy</button>
+    </div>
+  </main>
+
+  <p class="note">
+    Kursy: Coinbase (waluty i krypto), wykresy: Frankfurter (waluty) i CoinGecko (krypto).
+    Dane mają charakter poglądowy i nie są poradą finansową.
+    <br>
+    Ikona Solany: Clearus,
+    <a href="https://commons.wikimedia.org/wiki/File:Solana_cryptocurrency_two.jpg">Wikimedia Commons</a>,
+    licencja <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> (kadrowana i zmniejszona).
+  </p>
+
+  <script src="app.js"></script>
+</body>
+</html>
